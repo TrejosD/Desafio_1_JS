@@ -4,7 +4,9 @@ Proyecto estatico diseñado con **HTML** **CSS** **JS** donde practicamos el uso
 
 ## Acceso
 
-**ANADIR ENLAZE**
+```
+https://trejosd.github.io/Desafio_1_JS/
+```
 
 ## Descripción
 
